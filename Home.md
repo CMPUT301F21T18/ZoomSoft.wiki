@@ -19,7 +19,7 @@ Welcome to the ZoomSoft wiki!
     * [Team](https://github.com/CMPUT301F21T18/ZoomSoft/blob/main/doc/team.txt)
 * Part 2
     * sample
-    * sample
+    * [Storyboard]
     * [CRC cards](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/CRC-Cards)
     * sample
 * Part 3
