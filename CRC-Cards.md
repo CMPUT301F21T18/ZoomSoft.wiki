@@ -47,3 +47,25 @@
 | Adds new or edits exiting habit | MainPage |
 | Called by the add button on MainPage or edit button in HabitDisplay | Habits |
 | | HabitDisplay |
+
+
+| EditHabbitEvent | |
+| ----------- | ----------- |
+| Adds new or edits exiting habit | HabtEvents|
+| Includes add, edit, punctuality  | Habits |
+| date(scroller), status and optional data | HabitDisplay |
+| called either by the add or edit button | |
+
+| HabitEventDisplay| |
+| ----------- | ----------- |
+| Shows the data of the selected habit event from the associated habit | HabitEvents|
+| Edit and delete buttons for habit events  | Habits |
+|  | EditHabbitEvent |
+
+
+
+| HabitEvents| |
+| ----------- | ----------- |
+| gives list of events associated with a particular habit | EditHabbitEvent |
+| Tells whether habit occurred on a date and helps calculate progress  | Habits |
+| Stores date, status (done or not), optional comment, photo or geolocation of event-> class for hiding this type of data | Profiles |
