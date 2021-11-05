@@ -23,6 +23,10 @@ Welcome to the ZoomSoft wiki!
     * [CRC cards](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/CRC-Cards)
 * Part 3
     * [UML](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/UML)
+    * [Updated CRC cards](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/CRC-Cards)
+    * [Backlog](https://github.com/CMPUT301F21T18/ZoomSoft/projects/1)
+
+
 
 
 
