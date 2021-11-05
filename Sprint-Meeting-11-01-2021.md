@@ -15,7 +15,7 @@ What Was Discussed:
 * UI Discussion
 * Work on UML CLass Diagram 
 * Update Wiki Home page
-* Complete the assigned by the deadline
+* Complete the assigned tasks by the deadline
 
 
 
