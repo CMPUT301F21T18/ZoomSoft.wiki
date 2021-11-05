@@ -22,7 +22,7 @@ Welcome to the ZoomSoft wiki!
     * [Storyboard png](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/Storyboard)
     * [CRC cards](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/CRC-Cards)
 * Part 3
-    * [UML]
+    * [UML](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/UML)
 
 
 
