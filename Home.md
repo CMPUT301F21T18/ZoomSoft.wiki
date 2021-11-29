@@ -25,6 +25,8 @@ Welcome to the ZoomSoft wiki!
     * [UML](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/UML)
     * [Updated CRC cards](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/CRC-Cards)
     * [Backlog](https://github.com/CMPUT301F21T18/ZoomSoft/projects/1)
+* Part 4
+    * [Video Demo of App](https://youtu.be/p93RgNI2gxU)
 
 
 ### Meeting Details
