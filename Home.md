@@ -35,7 +35,13 @@ Welcome to the ZoomSoft wiki!
     [Scrum Meeting 31 10 2021](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/Scrum-Meeting-31-10-2021)\
     [Scrum Meeting 01 11 2021](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/Scrum-Meeting-01-11-2021)\
     [Meeting 02 11 2021](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/Meeting-02-11-2021)\
-    [Scrum Meeting 04 11 2021](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/Scrum-Meeting-04-11-2021)
+    [Scrum Meeting 04 11 2021](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/Scrum-Meeting-04-11-2021)\
+ [Scrum Meeting 20 11 2021](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/Scrum-Meeting-20-11-2021)\
+ [Meeting 18 11 2021](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/Meeting-18-11-2021)\
+[Scrum Meeting 25 11 2021](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/Scrum-Meeting-25-11-2021)\
+ [Meeting 26 11 2021](https://github.com/CMPUT301F21T18/ZoomSoft/wiki/Meeting-26-11-2021)
+
+
 
 
 
